@@ -4,7 +4,10 @@
    + private 는 돈을 내고 쓰면 가능하다.
      * 인당 월 4$ 정도 
      * 4 * 12 * 7명 = 350-14 = 336$ * 1300 = 43만원 정도
-
+ - Editing 은
+   + 기본적으로 markdown 문법으로 그냥 작성 가능
+   + Chrome 브라우저에 markdown 설치하면, 작성중인 문서를 바로 확인 가능하고, 작성후에 여기로 복붙 (copy paste) 하거나
+   + VSCode 에 markdown 이 지원됨으로, 여기서 쓰고, 복붙 하면 됨
  - image 는 ?
    + 그냥 drag and drop 도 되고, 
    + copy paste 도 됨, 자동으로 URL 이 생김
