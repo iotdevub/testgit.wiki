@@ -24,6 +24,9 @@
    + https://www.tablesgenerator.com/markdown_tables
    + [tablegenerator](https://www.tablesgenerator.com/markdown_tables)
 
+ - notion 과 연계
+   + [[Notion 연계]]
+
 ## wiki markdown 문법 (github markdown 문법)
  - 기본 - [기본 문법](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
  - 신규 추가 page 는 
