@@ -83,5 +83,5 @@ graph TD;
 ## 복작한 다이어그램
  - 복잡한 다이어그램은 draw.io 를 사용한다.
    + draw.io windows app 을 설치한다. [draw.io-20.8.16-windows-installer.exe](https://github.com/jgraph/drawio-desktop/releases/download/v20.8.16/draw.io-20.8.16-windows-installer.exe)
-   + 앱에서 그림을 그리고, 임베디드 형태로 내보내기 -> png 또는 SVG -> text 내용을 복사 -> wiki 에 넣는다.
-![제목 없는 다이어그램 drawio](https://user-images.githubusercontent.com/5917573/218419317-036473f3-fc56-4efa-b026-01b29d724545.svg)
+   + 앱에서 그림을 그리고, 내보내기 -> png 또는 SVG -> 파일로 저장 -> wiki 에 drag and drop 넣는다.
+   ![제목 없는 다이어그램 drawio](https://user-images.githubusercontent.com/5917573/218419317-036473f3-fc56-4efa-b026-01b29d724545.svg)
