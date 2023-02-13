@@ -1,5 +1,5 @@
 # How to use github Wiki
-## Welcome to the testgit wiki!
+## Basics
  - public project 는 wiki 가 가능하다.
    + private 는 돈을 내고 쓰면 가능하다.
      * 인당 월 4$ 정도 
@@ -24,11 +24,47 @@
    + https://www.tablesgenerator.com/markdown_tables
    + [tablegenerator](https://www.tablesgenerator.com/markdown_tables)
 
+## wiki markdown 문법 (github markdown 문법)
+ - 기본 - [기본 문법](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/quickstart-for-writing-on-github)
+ - 신규 추가 page 는 
+   + [[new page name 하고 닫으면 됨.
+ - 언급하기
+ - 삭제라인
+   + ~~ 를 쓰고 닫으면 됨
+   + ~~이렇게 쓰고 닫기~~
+ - bold 는 **
+ - all bold 는 ***
+ - [스타일링](https://docs.github.com/ko/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#styling-text)
+ - 코드 
+   + \`\`\` 을 쓰고 언어를 적고 내용을 쓴후에 닫으면 됨. \`\`\`
+   + ```python
+     def python_fuc():
+         return
+    ```
+ - task 는 \[ \] 를 쓰면됨
+   + [ ] 업무1 #1
+   + [ ] 업무2 #3
+ - folding 은 \<detail> 를 사용
+   + <details> 접히는 단락
+       이렇게 쓴다.
+   + </details>
+ - 다이어그램 은 memaid 를 쓴다. 
+   + \`\`\`mermaid 하고 쓴다. 
+```mermaid
+graph TD;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
+```
+ - 파일 
+  + excel 
+    * [개발이력프로파일양식.xls](https://github.com/iotdevub/testgit/files/10719475/default.xls)
+
 ## 업무 관리
  - projects 를 git 과 별개로 구성할수 있음.
  - projects 에서 item 을 추가하면, draft 로 생성이 되고, git 에 연동하면, git 에 issue 란에 같이 공유됨.
  - 전체 업무를 하나의 project 에서 관리하고, git 별로 할당하면, 해당 업무는 그 git 에 가면 별도로 볼수 있게 됨
- - 
 
 ## table
  - csv, excel 등등을 table generator 에서 copy paste 가 됨으로, 거기서 만들어서, 여기에 붙이면 좋음.
