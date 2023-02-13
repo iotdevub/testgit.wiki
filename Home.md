@@ -17,6 +17,7 @@
    + github 에 넣고, 이를 link 를 걸면 될것 같음 
    + wiki 용 전용 git 을 만들고, 이에 대해서 파일을 넣어두면 됨.
    + wiki 용 git 을 file server 로 사용하면 됨.
+   + 파일을 drag and drop 하면 자동으로 git 에 파일이 올라가고, wiki 에 link 가 생김. 25M 까지 가능, 비디오는 100M
 
  - 신규 page 는 
    + [[새로운페이지]]
